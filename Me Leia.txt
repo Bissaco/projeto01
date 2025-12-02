@@ -1,0 +1,1 @@
+O trabalho está incompleto, mas parte dele está funcional, precisa adicionar o ADM no banco de dados a mão, utilizando md5("senha") pra colocar a senha
